@@ -1,0 +1,14 @@
+# manipulation de données
+pandas
+
+# machine learning
+scikit-learn
+
+# sérialisation et sauvegarde de modèles
+joblib
+
+# lecture et écriture des fichiers YAML (paramètres)
+pyyaml
+
+# DVC avec support S3 pour DagsHub
+dvc[s3]

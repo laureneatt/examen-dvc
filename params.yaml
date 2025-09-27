@@ -1,0 +1,6 @@
+model:
+  name: GradientBoostingRegressor
+  params:
+    n_estimators: [100, 200]
+    max_depth: [3, 5]
+    learning_rate: [0.1, 0.05]
